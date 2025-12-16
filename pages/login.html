@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/style.css">
+    <title>Connexion</title>
+</head>
+<body>
+    <div class="container">
+        <!-- Section Mascotte -->
+        <div class="mascot-section">
+            <div class="mascot-wrapper">
+                <img src="../asset/mascot.png" alt="Mascotte" class="mascot-image">
+                <div class="speech-bubble">
+                    <h3>👋 Bienvenue !</h3>
+                    <p>Connectez-vous à votre compte pour accéder à toutes vos fonctionnalités. Entrez votre email et mot de passe dans les champs ci-contre.</p>
+                    <span class="tip">💡 Cochez "Se souvenir de moi" pour rester connecté !</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section Formulaire -->
+        <div class="form-section">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Connexion</h2>
+                    <p>Accédez à votre espace personnel</p>
+                </div>
+
+                <form method="POST" action="#">
+                    <div class="form-group">
+                        <label for="email">Adresse email</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">📧</span>
+                            <input type="email" name="email" id="email" placeholder="vous@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Mot de passe</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">🔒</span>
+                            <input type="password" name="password" id="password" placeholder="••••••••" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="remember" id="remember">
+                            <span class="checkmark"></span>
+                            Se souvenir de moi
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        <span>Se connecter</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+
+                    <div class="form-links">
+                        <a href="forgotPassword.html" class="link-forgot">Mot de passe oublié ?</a>
+                        <a href="register.html" class="link-register">Créer un compte</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="../scripts/transitions.js"></script>
+</body>
+</html>
